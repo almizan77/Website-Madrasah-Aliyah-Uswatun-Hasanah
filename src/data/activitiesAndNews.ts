@@ -1,72 +1,7 @@
 import type { AchievementItem, ActivityItem, NewsItem } from '../types';
 
 export const achievementsData: AchievementItem[] = [
-  {
-    id: 'ksm-nasional',
-    competition: 'Kompetisi Sains Madrasah (KSM) Bidang Fisika Terintegrasi',
-    rank: 'Juara 1 (Medali Emas)',
-    level: 'Nasional',
-    year: '2024',
-    studentName: 'Ahmad Faiz Rabbani',
-    category: 'Sains & Riset',
-    photo:
-      'https://lh3.googleusercontent.com/aida-public/AB6AXuBI9aP0AZxrzPw7xsOZPz9t5Su9Elm7--UhX0-qq1f6VfptUBmP7C6u6s0U3OpJ3PcOfTNcZ5zWZrcgmQtpqzqSywATcgeI_k5X2hRAKYViX-LBtXc-kPAa-OwW-fWv1m7DbMe6eBajUJ3GenRe0UScn-6KU55Rnv1LYvBrwddmy2uLgAyDi5o3Sv_Prv1_cCSx_CGUQsEDNjxMXLoEM7IFUYaXRAGSw5r6ZngC8kD5m5vxd3Cgcrks',
-  },
-  {
-    id: 'mtq-nasional',
-    competition: 'Musabaqah Hifdzil Qur’an (MHQ) 20 Juz Putra',
-    rank: 'Juara 2 Nasional',
-    level: 'Nasional',
-    year: '2024',
-    studentName: 'Muhammad Ziyad Al-Farabi',
-    category: 'Keagamaan & MTQ',
-    photo:
-      'https://lh3.googleusercontent.com/aida-public/AB6AXuD6DbHgeGKz8zTjaju9EBo8ad7u9USuMwRIVdxIHYiatnfPx34V6rg2hOiWOokjXpqxaWKvEXAKAGgfleMikv3aDbgiCjBW9sWqv97Vjr9d0Bszq_M6fOA_wQRyAgbBetVEe7q-nhIyviXkge4J6r7VsPevHNcdCxstYMFZSurmex4C0I5EjzDKOlCj-fYmXtCMsGkdORTubTi-y5Cs043srpE7q9xXC_aH3yZRmCG-2z7ARN5_C4ZD',
-  },
-  {
-    id: 'myres-kemenag',
-    competition: 'Madrasah Young Researchers Supercamp (MYRES) Bidang MST',
-    rank: 'Juara 1 Terbaik Nasional',
-    level: 'Nasional',
-    year: '2024',
-    studentName: 'Nadia Azzahra & Annisa Khairunnisa',
-    category: 'Sains & Riset',
-    photo:
-      'https://lh3.googleusercontent.com/aida-public/AB6AXuBSJmTxQ2bP3DjpyqGG-fVNJG5PsODXaqW-HbtScF_F--5xJvGJ2Ntp0F2AhgS3bBM49Mvggxj3D7RAvyV5OmUF3qKrC4v-eSwUuFIRa0ibf7i3lMeBDzqdI4UcSvC1GcbZ7aJUCl3volnF5xt_33T1hwJ1Z4bIyBLgiTKag0zS6dIoB7tnKOWjiaaLyRmTgV6qmybsOt7nE3mkHrv1aJA81spOPmqFreBpQjiQivSnMuQfy3JuRZXR',
-  },
-  {
-    id: 'debat-arab',
-    competition: 'Olimpiade Bahasa Arab (OBA) Tingkat Provinsi Jawa Tengah',
-    rank: 'Juara 1',
-    level: 'Provinsi',
-    year: '2024',
-    studentName: 'Lathifah Nur Azizah',
-    category: 'Bahasa & Diplomasi',
-    photo:
-      'https://lh3.googleusercontent.com/aida-public/AB6AXuCT3p7Mx3Arq5TNWXMyAH5OQE0lVcciytoId2mYLtJhm9jLlfWpqcy0lRrZPZ8cnpUB-oslL_XkcCDSoE4b1xBl6LvBJGonOLo8nmjX_pTJ0-zhd6jalDAMI8pIzF2JXu7F7G4zNEl5QWCTONrSGplJswkRq4UKDBJ_Pjs6k5Gl-7MSgpjjNiQbtwAhy7FBi4egj9l2b2V3vdz-VZmaEp-HhMsKHibtbrnYwO1wECTJHsdfsQKOm8xX',
-  },
-  {
-    id: 'silat-nasional',
-    competition: 'Pekan Olahraga dan Seni Ma’arif (PORSEMA)',
-    rank: 'Medali Emas Kelas C Putra',
-    level: 'Provinsi',
-    year: '2024',
-    studentName: 'Rayhan Surya Pratama',
-    category: 'Olahraga & Seni',
-    photo:
-      'https://lh3.googleusercontent.com/aida-public/AB6AXuDCtOFdgwlQ29aF6S4_jQEADnDOB25uGJL2XtjS_fhh9GW9-uPXKPYh6cX8_wjD9PNyx4O4MPEGtEj5n_7rg4qS-yYQGk42tSf6jS6bbXchteNKYAPhjGdxWBO1tRUpYLxS4N8ubVMvvlL9I7Tmk2Vh2Du5Ez8nzWG-U8H5D7qybQovF2_wifIoeeN5qegQTmY2AVLrr5W-V1UZRsJSlZqG6y14ZU8uFZa3Osjg9iRKee0G244yajVj',
-  },
-  {
-    id: 'mun-internasional',
-    competition: 'ASEAN Youth Model United Nations (Diplomacy Session)',
-    rank: 'Honorable Mention Delegate',
-    level: 'Nasional',
-    year: '2023',
-    studentName: 'Bilal Malik Ibrahim',
-    category: 'Bahasa & Diplomasi',
-    photo:
-      'https://lh3.googleusercontent.com/aida-public/AB6AXuA-CpZRD9QAhYO1abFIn-chE6zOG8j6YFoShDwv5hS1e4uH1aKYQBlEQchWwyJPCy-cLpdMsKAZmum1Ce72oSTNoANJZeZTEpWtCy__3mDXytOVRpuqG9x7XbdbX57RzHTUpMXJ64c3rZ9hvqpAN0Jf0liorIMU_P3nI9FWflzg0iLs7HWwzO3GNeP78-IP7lk6trh2EpyJYcsq5B9BabW1sb4G9ZK1mwZWNPIUUs_Y4GybarKdmT_R',
-  },
+
 ];
 
 export const activitiesData: ActivityItem[] = [
