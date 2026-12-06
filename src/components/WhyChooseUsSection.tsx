@@ -5,7 +5,7 @@ interface WhyChooseUsSectionProps {
   onOpenSpmbRegister: () => void;
 }
 
-const DEFAULT_IMAGE = "https://lh3.googleusercontent.com/aida-public/AB6AXuD6DbHgeGKz8zTjaju9EBo8ad7u9USuMwRIVdxIHYiatnfPx34V6rg2hOiWOokjXpqxaWKvEXAKAGgfleMikv3aDbgiCjBW9sWqv97Vjr9d0Bszq_M6fOA_wQRyAgbBetVEe7q-nhIyviXkge4J6r7VsPevHNcdCxstYMFZSurmex4C0I5EjzDKOlCj-fYmXtCMsGkdORTubTi-y5Cs043srpE7q9xXC_aH3yZRmCG-2z7ARN5_C4ZD";
+const DEFAULT_IMAGE = "/images/hero-building2.jpg";
 const STORAGE_KEY = 'why_choose_us_showcase_image';
 
 export const WhyChooseUsSection: React.FC<WhyChooseUsSectionProps> = ({ onOpenSpmbRegister }) => {
@@ -17,9 +17,9 @@ export const WhyChooseUsSection: React.FC<WhyChooseUsSectionProps> = ({ onOpenSp
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   const presetImages = [
-    { label: 'Gedung Madrasah', src: '/images/hero-building.jpg' },
-    { label: 'Santri Apel', src: '/images/santri-apel.jpg' },
-    { label: 'Aswaja Apel', src: '/images/aswaja-apel.jpg' },
+    { label: 'Gedung Madrasah', src: '/images/hero-building.jpeg' },
+    { label: 'Santri Apel', src: '/images/santri-apel.jpeg' },
+    { label: 'Aswaja Apel', src: '/images/aswaja-apel.jpeg' },
     { label: 'Default Banner', src: DEFAULT_IMAGE },
   ];
 

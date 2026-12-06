@@ -16,6 +16,7 @@ export interface SocialLinks {
   youtube: string;
 }
 
+
 export interface SchoolInfo {
   name: string;
   shortName: string;

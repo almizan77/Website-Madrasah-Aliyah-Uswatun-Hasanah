@@ -8,14 +8,14 @@ import type {
 
 export const spmbTracks: SpmbTrack[] = [
   {
-    id: 'reguler',
-    name: 'Jalur Reguler',
-    badge: 'Tes Seleksi Mandiri',
-    desc: 'Jalur seleksi berbasis tes potensi akademik komputer (CBT), tes kemampuan membaca Al-Qur’an (tahsin/tajwid), dan wawancara kepribadian calon siswa/siswi serta orang tua.',
+    id: 'Gelombang',
+    name: 'Gelombang 1',
+    badge: '',
+    desc: '25 November 2026- 25 Januari 2027 diskon 70% (Rp.900.000)',
     benefits: [
-      'Pilihan jurusan: MIPA atau IPS',
-      'Fasilitas laboratorium & pembelajaran modern terpadu',
-      'DISKON 50% Infaq Gedung & Sarana bagi pendaftar Gelombang 1',
+      ' ',
+      '',
+      '',
     ],
     requirements: [
       'Lulusan MTs / SMP sederajat tahun 2025 atau 2026',
@@ -26,13 +26,13 @@ export const spmbTracks: SpmbTrack[] = [
   },
   {
     id: 'prestasi',
-    name: 'Jalur Prestasi Unggulan',
-    badge: 'Bebas Uang Pangkal Gedung',
-    desc: 'Didedikasikan bagi siswa berprestasi di bidang sains (OSN/KSM), riset ilmiah (MYRES/OPSI), bahasa, maupun olahraga & seni tingkat kabupaten, provinsi, atau nasional.',
+    name: ' Gelombang 2',
+    badge: '',
+    desc: '26 Januari - 25 Maret 2027 diskon 50% (Rp 1.500.000).',
     benefits: [
-      'Bebas biaya tes akademik (Langsung verifikasi berkas)',
-      'Pembebasan 100% biaya Infaq Pembangunan Sarana Gedung',
-      'Pembinaan khusus masuk tim olimpiade sains madrasah',
+      '',
+      '',
+      '',
     ],
     requirements: [
       'Sertifikat Juara 1-3 resmi Kemenag, Kemendikbud, atau KONI',
@@ -44,14 +44,14 @@ export const spmbTracks: SpmbTrack[] = [
   },
   {
     id: 'tahfidz',
-    name: 'Jalur Beasiswa Tahfidz Qur’an',
-    badge: 'Bebas Biaya SPP s.d 100%',
-    desc: 'Fasilitas beasiswa pendidikan bertingkat hingga gratis SPP penuh bagi penghafal Al-Qur’an yang lulus uji sima’an tashih dewan muhaffizh.',
+    name: 'Gelombang 3',
+    badge: '',
+    desc: '26 Maret - 25 Juni 2027 diskon 20% (Rp 2.400.000).',
     benefits: [
-      'Hafal 5 - 9 Juz: Beasiswa SPP 50% selama 3 tahun',
-      'Hafal 10 - 19 Juz: Beasiswa SPP 75% + Infaq Gedung 50%',
-      'Hafal 20 - 30 Juz: Beasiswa Bebas Biaya SPP & Pendidikan Penuh 100%',
-      'Bimbingan langsung sanad muttashil Al-Qur’an',
+      '',
+      '',
+      '',
+      '',
     ],
     requirements: [
       'Memiliki hafalan Al-Qur’an minimal 5 Juz mutqin',
@@ -63,13 +63,13 @@ export const spmbTracks: SpmbTrack[] = [
   },
   {
     id: 'khusus',
-    name: 'Jalur Afirmasi & Dhuafa Berprestasi',
-    badge: 'Bantuan KIP & Mitra BAZNAS',
-    desc: 'Skema pembiayaan khusus untuk memberikan kesempatan pendidikan madrasah berkualitas bagi siswa dan siswi berprestasi dari keluarga pemegang KIP / PKH.',
+    name: 'Non Gelombang',
+    badge: '',
+    desc: '26 Juni - 15 Juli 2027 tanpa diskon (Rp 3.000.000).',
     benefits: [
-      'Subsidi penuh biaya pendidikan melalui kemitraan BAZNAS',
-      'Bantuan paket seragam dan buku modul pembelajaran',
-      'Pembinaan pembekalan wirausaha dan life-skills',
+      '',
+      '',
+      '',
     ],
     requirements: [
       'Memiliki Kartu Indonesia Pintar (KIP) / PKH / SKTM resmi',
@@ -128,8 +128,8 @@ export const spmbSteps: SpmbStep[] = [
 export const spmbSchedule: SpmbScheduleItem[] = [
   {
     event: 'Pendaftaran Online & Unggah Berkas',
-    wave1: '1 Jan - 31 Mar 2026',
-    wave2: '1 Apr - 15 Jun 2026',
+    wave1: '',
+    wave2: '',
     note: 'Melalui portal spmb.uswatunhasanah.sch.id',
   },
   {

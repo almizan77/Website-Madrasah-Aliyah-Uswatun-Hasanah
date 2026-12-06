@@ -86,7 +86,7 @@ export const AlumniSection: React.FC = () => {
             return (
               <div
                 key={alumni.id}
-                className="bg-background rounded-2xl border border-outline-variant/60 p-6 flex flex-col justify-between shadow-xs hover:shadow-xl hover:border-primary/50 transition-all duration-300 group hover:-translate-y-1 relative"
+                className="bg-background rounded-2xl border border-outline-variant/60 p-6 flex flex-col shadow-xs hover:shadow-xl hover:border-primary/50 transition-all duration-300 group hover:-translate-y-1 relative"
               >
                 <div>
                   {/* Photo Container with Ganti Foto Trigger */}

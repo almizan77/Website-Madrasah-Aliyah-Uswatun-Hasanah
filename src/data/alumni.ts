@@ -16,7 +16,7 @@ export const alumniData: AlumniItem[] = [
     institution: 'YONIF TP 443',
     major: '',
     photo: '/images/tri_mukti_wibowo.png',
-    photoPosition: '50% 25%',
+    photoPosition: '50% 55%',
     photoScale: 1.04,
     quote:
       'Saat bersekolah di MA Uswatun Hasanah banyak sekali ilmu pengetahuan dan wawasan yang saya dapatkan serta banyak sekali kegiatan pendukung yang bisa mengembangkan hardskill dan softskill saya, sehingga saya bisa seperti sekarang ini. Terimakasih Bapak/Ibu Guru semua dan semoga MA Uswatun Hasanah semakin maju. Pesan saya: Tetap semangat jangan menyerah! Kegagalan adalah suatu pembelajaran bukan suatu kegagalan.',
@@ -29,7 +29,7 @@ export const alumniData: AlumniItem[] = [
     institution: 'Universitas Wahid Hasyim Semarang (UNWAHAS)',
     major: '',
     photo: '/images/akhmad_nurasikin.jpg?v=5',
-    photoPosition: '50% 0%',
+    photoPosition: '55% 13%',
     photoScale: 1.06,
     quote:
       'Selama menempuh pendidikan di MA Uswatun Hasanah, saya mendapatkan banyak pengalaman berharga, baik dari sisi ilmu agama maupun pembentukan karakter. Para guru tidak hanya mengajarkan ilmu, tetapi juga menanamkan nilai-nilai keikhlasan, kedisiplinan, dan tanggung jawab. Nilai-nilai tersebut menjadi bekal penting dalam perjalanan karir dan kehidupan saya hingga saat ini. Terima kasih kepada seluruh guru dan civitas MA Uswatun Hasanah yang telah menjadi bagian penting dalam perjalanan hidup saya.',
@@ -66,6 +66,7 @@ export const alumniData: AlumniItem[] = [
     major: '',
     photo: '/images/fatatun_nafiah.jpg?v=3',
     photoPosition: '50% 12%',
+    photoScale: 1.00,
     quote:
       'Kesan saya selama menempuh pendidikan di MA Uswatun Hasanah Semarang sangat berkesan dan tak terlupakan. Lingkungan madrasah yang religius, para guru yang sabar dan penuh kasih sayang, serta teman-teman yang saling mendukung telah membentuk karakter saya hingga menjadi seperti sekarang. Pesan saya untuk adik-adik, manfaatkan waktu belajar sebaik mungkin, hormati guru, dan teruslah berprestasi agar bisa membawa nama baik madrasah tercinta.',
   },

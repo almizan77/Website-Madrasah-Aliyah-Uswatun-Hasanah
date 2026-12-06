@@ -150,28 +150,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               })}
             </div>
 
-            <div className="pt-2 border-t border-outline-variant/40 flex flex-col gap-2">
-              <button
-                type="button"
-                onClick={() => {
-                  setMobileMenuOpen(false);
-                  onOpenSpmbRegister();
-                }}
-                className="w-full py-3 rounded-lg bg-primary text-on-primary font-bold text-sm flex items-center justify-center gap-2 shadow-sm cursor-pointer"
-              >
-                <span className="material-symbols-outlined text-[18px]">how_to_reg</span>
-                <span>DAFTAR SEKARANG (SPMB ONLINE)</span>
-              </button>
-              <a
-                href={`https://wa.me/${schoolInfo.whatsappClean}?text=Assalamu'alaikum%20Panitia%20SPMB,%20saya%20ingin%20bertanya`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full py-2.5 rounded-lg border border-outline-variant text-on-surface text-center font-semibold text-sm flex items-center justify-center gap-2 hover:bg-surface-container transition"
-              >
-                <span className="material-symbols-outlined text-[18px] text-primary">chat</span>
-                <span>Konsultasi WhatsApp</span>
-              </a>
-            </div>
+           
           </div>
         )}
       </header>

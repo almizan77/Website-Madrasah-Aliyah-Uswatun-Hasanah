@@ -1,0 +1,351 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+
+.spmb-promo {
+  --emerald-dark: #064e3b;
+  --emerald-main: #047857;
+  --gold: #c49a35;
+
+  .spmb-promo {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  flex: 1;
+  min-width: 0;
+}
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  overflow: hidden;
+
+  padding: 18px;
+  border-radius: 20px;
+  border: 1px solid rgba(212, 175, 55, 0.45);
+
+  background:
+    radial-gradient(
+      circle at 100% 0%,
+      rgba(212, 175, 55, 0.12),
+      transparent 40%
+    ),
+    linear-gradient(145deg, #ffffff, #f0fdf4);
+
+  box-shadow: 0 8px 24px rgba(6, 78, 59, 0.07);
+
+  font-family: 'Plus Jakarta Sans', sans-serif;
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  animation: promoEntrance 0.7s ease both;
+}
+
+.spmb-promo * {
+  box-sizing: border-box;
+}
+
+.spmb-promo::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+
+  background: linear-gradient(
+    90deg,
+    #064e3b,
+    #10b981,
+    #d4af37,
+    #fef3c7
+  );
+}
+
+
+.spmb-promo:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(6, 78, 59, 0.13);
+}
+
+/* HEADER */
+
+.spmb-promo-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+
+  position: relative;
+  z-index: 1;
+}
+
+.spmb-promo-label {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+  line-height: 1.7;
+  color: #64748b;
+}
+
+.spmb-promo-status {
+  flex-shrink: 0;
+
+  padding: 7px 11px;
+  border-radius: 30px;
+
+  background: #064e3b;
+  color: #fef3c7;
+
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 1.5;
+  text-align: center;
+  letter-spacing: 0.3px;
+
+  box-shadow: 0 3px 10px rgba(6, 78, 59, 0.15);
+}
+
+/* DATE */
+
+.spmb-promo-date {
+  position: relative;
+  z-index: 1;
+
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+
+  margin-top: 20px;
+
+  color: #064e3b;
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1.65;
+  letter-spacing: 0;
+}
+
+.spmb-date-icon {
+  flex-shrink: 0;
+  color: #c49a28;
+  font-size: 17px;
+}
+
+/* DIVIDER */
+
+.spmb-promo-divider {
+  height: 1px;
+  margin: 17px 0;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(212, 175, 55, 0.55),
+    transparent
+  );
+}
+
+/* DISCOUNT */
+
+.spmb-promo-offer {
+  position: relative;
+  z-index: 1;
+
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  gap: 15px;
+}
+
+.spmb-promo-discount {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+
+  width: 100%;
+  min-width: 0;
+}
+
+.spmb-discount-caption {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+  color: #a17a16;
+}
+
+.spmb-discount-value {
+  display: block;
+  max-width: 100%;
+
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(23px, 2vw, 29px);
+  font-weight: 800;
+  line-height: 1.25;
+
+  white-space: nowrap;
+
+  background: linear-gradient(
+    110deg,
+    #a87912,
+    #e7c35e,
+    #bd9229,
+    #8a6815
+  );
+
+  background-size: 200% auto;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  animation: goldShimmer 5s linear infinite;
+}
+
+.spmb-discount-special {
+  display: block;
+  max-width: 100%;
+
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(17px, 1.5vw, 21px);
+  font-weight: 800;
+  line-height: 1.3;
+
+  color: #a87912;
+
+  overflow-wrap: break-word;
+}
+
+/* PRICE */
+
+.spmb-promo-price {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 5px;
+
+  width: 100%;
+  min-width: 0;
+
+  padding: 13px 14px;
+  border-radius: 13px;
+
+  .spmb-promo-price {
+  margin-top: auto;
+}
+
+  background: linear-gradient(
+    120deg,
+    #064e3b,
+    #047857
+  );
+
+  box-shadow: 0 5px 14px rgba(6, 78, 59, 0.15);
+}
+
+.spmb-price-caption {
+  color: #d1fae5;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.spmb-price-value {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+
+  color: #fef3c7;
+  font-size: clamp(19px, 2vw, 23px);
+  font-weight: 800;
+  line-height: 1.35;
+  letter-spacing: -0.5px;
+
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* FOOTER */
+
+.spmb-promo-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+
+  margin-top: 16px;
+
+  color: #a17a16;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+/* ANIMATIONS */
+
+@keyframes promoEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes goldShimmer {
+  to {
+    background-position: 200% center;
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+  .spmb-promo {
+    padding: 17px;
+  }
+
+  .spmb-discount-value {
+    font-size: 27px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+  .spmb-promo {
+    padding: 17px;
+    border-radius: 16px;
+  }
+
+  .spmb-promo-date {
+    font-size: 12px;
+  }
+
+  .spmb-discount-value {
+    font-size: 25px;
+  }
+
+  .spmb-price-value {
+    font-size: 21px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .spmb-promo,
+  .spmb-discount-value {
+    animation: none;
+  }
+
+  .spmb-promo {
+    transition: none;
+  }
+}

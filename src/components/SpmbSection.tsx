@@ -1,11 +1,14 @@
 import React, { useState } from 'react';
+import SpmbPromo from './SpmbPromo';
+
 import {
   spmbTracks,
   spmbSteps,
   spmbSchedule,
   faqData,
-  SpmbTrack,
 } from '../data/schoolData';
+
+import type { SpmbTrack } from '../types';
 
 interface SpmbSectionProps {
   onOpenSpmbRegister: () => void;
@@ -32,73 +35,14 @@ export const SpmbSection: React.FC<SpmbSectionProps> = ({
             Penerimaan Murid Baru
           </h2>
           <p className="font-body-lg text-body-lg text-on-surface-variant mt-3">
-            Informasi lengkap seputar jalur seleksi, persyaratan berkas, alur pendaftaran, serta jadwal dan rincian biaya pendidikan di MA Uswatun Hasanah.
+            Informasi lengkap seputar biaya masing-masing gelombang MA Uswatun Hasanah.
           </p>
         </div>
 
         {/* Interactive SPMB Navigation Tabs */}
         <div id="spmb-tabs" className="scroll-mt-24 mb-10">
           <div className="flex flex-wrap items-center justify-center gap-2 p-1.5 bg-surface-container-low rounded-2xl max-w-2xl mx-auto border border-outline-variant/60">
-            <button
-              type="button"
-              onClick={() => setActiveTab('jalur')}
-              className={`flex-1 py-3 px-4 rounded-xl font-label-md text-label-md font-bold transition-all cursor-pointer flex items-center justify-center gap-2 ${
-                activeTab === 'jalur'
-                  ? 'bg-primary text-on-primary shadow-xs'
-                  : 'text-on-surface-variant hover:text-on-surface hover:bg-surface-container'
-              }`}
-            >
-              <span className="material-symbols-outlined text-[18px]">alt_route</span>
-              <span>Jalur Pendaftaran</span>
-            </button>
-            <button
-              type="button"
-              onClick={() => setActiveTab('syarat')}
-              className={`flex-1 py-3 px-4 rounded-xl font-label-md text-label-md font-bold transition-all cursor-pointer flex items-center justify-center gap-2 ${
-                activeTab === 'syarat'
-                  ? 'bg-primary text-on-primary shadow-xs'
-                  : 'text-on-surface-variant hover:text-on-surface hover:bg-surface-container'
-              }`}
-            >
-              <span className="material-symbols-outlined text-[18px]">checklist</span>
-              <span>Persyaratan</span>
-            </button>
-            <button
-              type="button"
-              onClick={() => setActiveTab('alur')}
-              className={`flex-1 py-3 px-4 rounded-xl font-label-md text-label-md font-bold transition-all cursor-pointer flex items-center justify-center gap-2 ${
-                activeTab === 'alur'
-                  ? 'bg-primary text-on-primary shadow-xs'
-                  : 'text-on-surface-variant hover:text-on-surface hover:bg-surface-container'
-              }`}
-            >
-              <span className="material-symbols-outlined text-[18px]">timeline</span>
-              <span>Alur Seleksi</span>
-            </button>
-            <button
-              type="button"
-              onClick={() => setActiveTab('jadwal')}
-              className={`flex-1 py-3 px-4 rounded-xl font-label-md text-label-md font-bold transition-all cursor-pointer flex items-center justify-center gap-2 ${
-                activeTab === 'jadwal'
-                  ? 'bg-primary text-on-primary shadow-xs'
-                  : 'text-on-surface-variant hover:text-on-surface hover:bg-surface-container'
-              }`}
-            >
-              <span className="material-symbols-outlined text-[18px]">calendar_month</span>
-              <span>Jadwal &amp; Biaya</span>
-            </button>
-            <button
-              type="button"
-              onClick={() => setActiveTab('faq')}
-              className={`flex-1 py-3 px-4 rounded-xl font-label-md text-label-md font-bold transition-all cursor-pointer flex items-center justify-center gap-2 ${
-                activeTab === 'faq'
-                  ? 'bg-primary text-on-primary shadow-xs'
-                  : 'text-on-surface-variant hover:text-on-surface hover:bg-surface-container'
-              }`}
-            >
-              <span className="material-symbols-outlined text-[18px]">help</span>
-              <span>FAQ</span>
-            </button>
+          
           </div>
         </div>
 
@@ -109,56 +53,41 @@ export const SpmbSection: React.FC<SpmbSectionProps> = ({
               {spmbTracks.map((track) => (
                 <div
                   key={track.id}
-                  className={`rounded-2xl p-6 border flex flex-col justify-between transition-all duration-300 hover:shadow-xl ${
-                    track.isPopular
-                      ? 'bg-surface-container-lowest border-2 border-primary shadow-md relative'
-                      : 'bg-background border-outline-variant/60'
+                  className={`rounded-2xl p-6 border-2 border-emerald-700 flex flex-col justify-between transition-all duration-300 hover:shadow-xl ${
+                  track.isPopular
+                    ? 'bg-surface-container-lowest shadow-md relative'
+                    : 'bg-background'
                   }`}
                 >
-                  {track.isPopular && (
-                    <span className="absolute -top-3 right-6 bg-secondary text-on-secondary font-bold text-[11px] px-3 py-0.5 rounded-full shadow-xs">
-                      Favorit Pendaftar
-                    </span>
-                  )}
-                  <div>
-                    <div className="w-12 h-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-4">
-                      <span className="material-symbols-outlined text-[28px]">{track.icon}</span>
-                    </div>
+                  
+                  <div className="flex flex-col flex-1">
+                   
                     <span className="text-xs font-bold text-secondary uppercase tracking-wider block mb-1">
                       {track.badge}
                     </span>
                     <h3 className="font-headline-md text-xl font-bold text-on-background mb-2">
                       {track.name}
                     </h3>
-                    <p className="font-body-sm text-sm text-on-surface-variant leading-relaxed mb-4">
-                      {track.desc}
-                    </p>
+                    <div className="mb-4 w-full flex flex-1">
+                    <SpmbPromo track={track} />
+                    </div>
 
                     <div className="border-t border-outline-variant/30 pt-3">
                       <h4 className="text-xs font-bold text-on-background uppercase mb-2">
-                        Keuntungan Utama:
+        
                       </h4>
                       <ul className="space-y-1.5 text-xs text-on-surface">
                         {track.benefits.map((b, i) => (
-                          <li key={i} className="flex items-start gap-1.5">
-                            <span className="material-symbols-outlined text-primary text-[15px] shrink-0 mt-0.5">
-                              check
-                            </span>
-                            <span>{b}</span>
-                          </li>
-                        ))}
+  <li key={i} className="text-xs text-on-surface leading-relaxed">
+    {b}
+  </li>
+))}
                       </ul>
                     </div>
                   </div>
 
                   <div className="mt-6 pt-4 border-t border-outline-variant/40">
-                    <button
-                      type="button"
-                      onClick={() => setSelectedTrack(track)}
-                      className="w-full py-2.5 rounded-xl border border-primary text-primary font-bold text-xs hover:bg-primary hover:text-on-primary transition cursor-pointer"
-                    >
-                      Lihat Syarat Jalur Ini
-                    </button>
+              
                   </div>
                 </div>
               ))}
@@ -304,17 +233,21 @@ export const SpmbSection: React.FC<SpmbSectionProps> = ({
                 <thead>
                   <tr className="border-b-2 border-outline-variant/60 bg-surface-container-low text-on-surface font-bold">
                     <th className="py-3 px-4">Tahapan Kegiatan</th>
-                    <th className="py-3 px-4 text-primary">Gelombang 1 (Utama)</th>
-                    <th className="py-3 px-4 text-secondary">Gelombang 2 (Reguler)</th>
-                    <th className="py-3 px-4">Keterangan</th>
+                      <th className="py-3 px-4 text-emerald-700">Gelombang 1 (Utama)</th>
+                      <th className="py-3 px-4 text-secondary">Gelombang 2 (Reguler)</th>
+                    
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-outline-variant/40">
                   {spmbSchedule.map((item, idx) => (
                     <tr key={idx} className="hover:bg-surface-container-low/50 transition">
                       <td className="py-3.5 px-4 font-semibold text-on-background">{item.event}</td>
-                      <td className="py-3.5 px-4 font-bold text-primary">{item.wave1}</td>
-                      <td className="py-3.5 px-4 font-semibold text-secondary">{item.wave2}</td>
+                      <td className="py-3.5 px-4 font-bold text-emerald-800 bg-emerald-50">
+  {item.wave1}
+</td>
+<td className="py-3.5 px-4 font-semibold text-emerald-800 bg-emerald-50">
+  {item.wave2}
+</td>
                       <td className="py-3.5 px-4 text-xs text-on-surface-variant">{item.note}</td>
                     </tr>
                   ))}
@@ -351,16 +284,7 @@ export const SpmbSection: React.FC<SpmbSectionProps> = ({
                   key={index}
                   className="rounded-xl border border-outline-variant/50 overflow-hidden bg-surface-container-lowest"
                 >
-                  <button
-                    type="button"
-                    onClick={() => setOpenFaqIndex(isOpen ? null : index)}
-                    className="w-full text-left p-4.5 font-bold text-on-background flex items-center justify-between gap-4 hover:bg-surface-container-low transition cursor-pointer text-sm sm:text-base"
-                  >
-                    <span>{faq.question}</span>
-                    <span className="material-symbols-outlined text-[20px] text-primary shrink-0">
-                      {isOpen ? 'expand_less' : 'expand_more'}
-                    </span>
-                  </button>
+                  
                   {isOpen && (
                     <div className="px-4.5 pb-4 pt-1 font-body-md text-sm text-on-surface-variant leading-relaxed border-t border-outline-variant/30 bg-surface-container-low/40">
                       {faq.answer}
@@ -391,18 +315,12 @@ export const SpmbSection: React.FC<SpmbSectionProps> = ({
                   </h3>
                 </div>
               </div>
-              <button
-                type="button"
-                onClick={() => setSelectedTrack(null)}
-                className="p-1 rounded-lg text-on-surface-variant hover:bg-surface-container cursor-pointer"
-              >
-                <span className="material-symbols-outlined text-[20px]">close</span>
-              </button>
+              
             </div>
 
-            <p className="font-body-md text-body-md text-on-surface leading-relaxed mb-4">
-              {selectedTrack.desc}
-            </p>
+            <div className="mb-4">
+            <SpmbPromo track={selectedTrack} />
+            </div>
 
             <div className="bg-surface-container-low p-4 rounded-xl border border-outline-variant/40 space-y-2 mb-6">
               <h4 className="font-bold text-sm text-primary">Syarat Khusus Jalur Ini:</h4>
@@ -419,16 +337,7 @@ export const SpmbSection: React.FC<SpmbSectionProps> = ({
             </div>
 
             <div className="flex gap-3">
-              <button
-                type="button"
-                onClick={() => {
-                  setSelectedTrack(null);
-                  onOpenSpmbRegister();
-                }}
-                className="flex-1 py-3 bg-primary text-on-primary font-bold text-sm rounded-xl hover:bg-primary-container transition cursor-pointer"
-              >
-                Daftar Jalur Ini
-              </button>
+              
               <button
                 type="button"
                 onClick={() => setSelectedTrack(null)}

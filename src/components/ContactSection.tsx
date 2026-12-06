@@ -18,10 +18,7 @@ export const ContactSection: React.FC = () => {
             Kontak &amp; Lokasi Madrasah
           </h2>
 
-          <p className="font-body-lg text-body-lg text-on-surface-variant mt-3">
-            Kami siap menyambut kunjungan silaturahmi calon siswa dan orang
-            tua di kampus MA Uswatun Hasanah setiap hari kerja.
-          </p>
+    
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
@@ -91,7 +88,7 @@ export const ContactSection: React.FC = () => {
     className="w-12 h-12 rounded-xl bg-surface-container-low hover:bg-primary/10 flex items-center justify-center transition"
   >
     <img
-      src="/tiktok.png"
+      src="/images/tiktok.png"
       alt="TikTok"
       className="w-7 h-7 object-contain"
     />
@@ -107,7 +104,7 @@ export const ContactSection: React.FC = () => {
     className="w-12 h-12 rounded-xl bg-surface-container-low hover:bg-primary/10 flex items-center justify-center transition"
   >
     <img
-      src="/youtube.png"
+      src="/images/youtube.png"
       alt="YouTube"
       className="w-7 h-7 object-contain"
     />

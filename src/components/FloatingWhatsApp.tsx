@@ -12,7 +12,7 @@ export const FloatingWhatsApp: React.FC = () => {
       )}
 
       <a
-        href="https://wa.me/6285740682660?text=Assalamu%27alaikum%2C%20saya%20ingin%20bertanya%20tentang%20SPMB."
+        href="https://wa.me/6281542582766?text=Assalamu%27alaikum%2C%20saya%20ingin%20bertanya%20tentang%20SPMB."
         target="_blank"
         rel="noopener noreferrer"
         onMouseEnter={() => setShowTooltip(true)}
@@ -21,7 +21,7 @@ export const FloatingWhatsApp: React.FC = () => {
         aria-label="Konsultasi WhatsApp SPMB"
       >
         <img
-          src="/whatsapp.png"
+          src="/images/whatsapp.png"
           alt=""
           className="w-8 h-8 object-contain"
         />

@@ -18,6 +18,7 @@ export const yayasanInfo: YayasanInfo = {
   city: 'Kota Semarang, Jawa Tengah',
   units: [
     {
+
       id: 'pondok',
       name: 'Pondok Pesantren Darul Husna',
       badge: 'Pondok Pesantren',
@@ -34,7 +35,7 @@ export const yayasanInfo: YayasanInfo = {
       websiteUrl: 'https://pondok.darulhusna.sch.id',
       icon: 'mosque',
       stats: 'Tahfidz 30 Juz & Asrama',
-      contactWa: '6281276171829',
+      contactWa: '',
       colorTheme: {
         badgeBg: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40',
         badgeText: 'text-emerald-300',
@@ -145,9 +146,9 @@ export const schoolInfo: SchoolInfo = {
   city: 'Kota Semarang',
   province: 'Jawa Tengah',
   postalCode: '50156',
-  phone: '(024) 76171829',
-  whatsapp: '+62 812-7617-1829',
-  whatsappClean: '6281276171829',
+  phone: '',
+  whatsapp: '081542582766 / 081212884194',
+  whatsappClean: '081542582766/081212884194',
   email: 'info@mauh-semarang.sch.id',
   mapsUrl: 'https://maps.google.com/?q=MA+Uswatun+Hasanah+Mangkang+Wetan+Semarang',
   mapsEmbedUrl:
@@ -158,6 +159,7 @@ export const schoolInfo: SchoolInfo = {
     youtube: 'https://youtube.com/@mauswatunhasanahsemarang',
   },
 };
+
 
 export const visionMissionData: VisionMission = {
   vision:
@@ -187,7 +189,7 @@ export const statisticsData: StatisticItem[] = [
     suffix: '',
     label: 'Guru & Tenaga Pendidik',
     icon: 'school',
-    description: '100% S1/S2 lulusan PTN ternama & Universitas Timur Tengah bersertifikat',
+    description: '100% S1/S2 lulusan PTN ',
   },
   {
     id: 'achievements',
@@ -203,7 +205,7 @@ export const statisticsData: StatisticItem[] = [
     suffix: '+',
     label: 'Program & Ekstrakurikuler',
     icon: 'palette',
-    description: 'Mewadahi bakat sains, bahasa, kepanduan, olahraga, & seni Islami',
+    description: 'Mewadahi bakat sains, kepanduan, olahraga, & seni Islami',
   },
   {
     id: 'ptn',
@@ -211,7 +213,7 @@ export const statisticsData: StatisticItem[] = [
     suffix: '%',
     label: 'Lulusan Tembus PTN/LN',
     icon: 'stars',
-    description: 'Diterima melalui SNBP, SNBT, Kedinasan, & Beasiswa Univ. Al-Azhar Mesir',
+    description: 'Diterima melalui SNBP, SNBT, Kedinasan',
   },
 ];
 
@@ -221,12 +223,14 @@ export const featuredPrograms: ProgramItem[] = [
     title: 'Amaliyah Aswaja Annahdliyyah',
     tag: 'Keagamaan Unggulan',
     icon: 'menu_book',
-    image: '/images/aswaja-apel.jpg',
+
+    image: '/images/santri-apel.jpeg',
+
     images: [
-      '/images/aswaja-apel.jpg',
-      'https://lh3.googleusercontent.com/aida-public/AB6AXuCwRBV9k1SVX-vkF27M1Dww6H_tmA8FIl-kbruO_0Y90f--tc-suM221bgFV36Y84OiwAR-TULUBw9IdREL5L9KkzUYd7p8zDqaRyL0NfZeMGRxXQjq_R30GrToyMCksqD_KC6jR14POnWvnsdGZir-oE82J03S8GaIS7ub2nOrpaeBcr8X4tsAPAKA8NOkrFwXKSrnj-V9HUARp4CudRC1YVUmROOTwQc6Eh56eXzru7u7Jd8yYxb3',
-      '/images/hero-building.jpg',
-    ],
+    '/images/santri-apel.jpeg',
+    '/images/aswaja-sholat.jpeg',
+    '/images/aswaja-zikir.jpeg',
+  ],
     shortDesc:
       "Pengamalan dan pembiasaan amaliyah Ahlussuannah wal jama'ah An-Nahdiyyah: Istighotsah, Sholat duha, tahlil dan do'a",
     fullDesc:
@@ -245,9 +249,9 @@ export const featuredPrograms: ProgramItem[] = [
     tag: 'Turats Pesantren',
     icon: 'auto_stories',
     image:
-      'https://lh3.googleusercontent.com/aida-public/AB6AXuCwRBV9k1SVX-vkF27M1Dww6H_tmA8FIl-kbruO_0Y90f--tc-suM221bgFV36Y84OiwAR-TULUBw9IdREL5L9KkzUYd7p8zDqaRyL0NfZeMGRxXQjq_R30GrToyMCksqD_KC6jR14POnWvnsdGZir-oE82J03S8GaIS7ub2nOrpaeBcr8X4tsAPAKA8NOkrFwXKSrnj-V9HUARp4CudRC1YVUmROOTwQc6Eh56eXzru7u7Jd8yYxb3',
+      '/images/ngaji.jpeg',
     shortDesc:
-      'Kajian kitab kuning (kutubut turats) berbasis metode sorogan dan bandongan: nahwu, sharaf, fiqih, aqidah, akhlak, dan tasawuf dibimbing asatidz berkompeten.',
+      'Kajian kitab kuning berbasis metode bandongan kitab fiqih, dengan bimbingan asatidz berkompeten.',
     fullDesc:
       'Pendalaman khazanah keilmuan Islam klasik melalui pembelajaran kitab kuning standar pesantren salaf. Peserta didik dilatih membaca, menerjemahkan gandul/makna pegon, memahami kaidah gramatika bahasa Arab (Nahwu & Sharaf), serta menggali dalil hukum fiqih mazhab Syafi’i.',
     highlights: [
@@ -264,9 +268,9 @@ export const featuredPrograms: ProgramItem[] = [
     tag: 'Eksplorasi Potensi',
     icon: 'sports_soccer',
     image:
-      'https://lh3.googleusercontent.com/aida-public/AB6AXuDCtOFdgwlQ29aF6S4_jQEADnDOB25uGJL2XtjS_fhh9GW9-uPXKPYh6cX8_wjD9PNyx4O4MPEGtEj5n_7rg4qS-yYQGk42tSf6jS6bbXchteNKYAPhjGdxWBO1tRUpYLxS4N8ubVMvvlL9I7Tmk2Vh2Du5Ez8nzWG-U8H5D7qybQovF2_wifIoeeN5qegQTmY2AVLrr5W-V1UZRsJSlZqG6y14ZU8uFZa3Osjg9iRKee0G244yajVj',
+      '/images/futsal.jpeg',
     shortDesc:
-      'Wadah ekspresi siswa dan siswi di bidang seni tilawah Qur’an, kaligrafi, jurnalistik media, kepanduan Pramuka, serta cabang olahraga unggulan seperti futsal, badminton, dan bela diri silat.',
+      'Wadah ekspresi siswa dan siswi di bidang olahraga unggulan futsal.',
     fullDesc:
       'Setiap bakat siswa dan siswi dihargai dan dibimbing oleh pelatih profesional. Kami menyediakan fasilitas sarana olahraga indoor/outdoor dan studio multimedia untuk memacu prestasi non-akademik di tingkat daerah hingga nasional.',
     highlights: [
@@ -317,7 +321,7 @@ export const facilitiesData: FacilityItem[] = [
     id: 'gedung-kampus',
     title: 'Gedung Kampus Hijau 3 Lantai',
     category: 'Kampus Terpadu',
-    image: '/images/hero-building1 (2).jpg',
+    image: '/images/hero-building3 - Copy.jpg',
     caption:
       'Gedung pembelajaran 3 lantai representatif MA Uswatun Hasanah Semarang yang dilengkapi ruang kelas modern, laboratorium riset, serta lingkungan asri sejuk berwawasan Islami.',
     specs: ['Gedung 3 Lantai Representatif', 'Ruang Kelas Nyaman & Interaktif', 'Halaman & Taman Asri Hijau', 'Akses Strategis Kota Semarang'],
@@ -327,7 +331,7 @@ export const facilitiesData: FacilityItem[] = [
     title: 'Lapangan Olahraga',
     category: 'Olahraga & Jasmani',
     image:
-      'public/Lapangan.jpg',
+      '/images/Lapangan.jpeg',
     caption:
       'Sarana lapangan olahraga multiguna terbuka dan representatif untuk kegiatan olahraga siswa-siswi, senam pagi, latihan ketangkasan, dan apel upacara madrasah.',
     specs: ['Lapangan Terbuka Luas', 'Kegiatan Olahraga & Senam', 'Area Apel & Upacara', 'Fasilitas Kebugaran Siswa'],
@@ -337,7 +341,7 @@ export const facilitiesData: FacilityItem[] = [
     title: 'Laboratorium Komputer',
     category: 'TIK & Komputasi',
     image:
-      'public/lab.jpg',
+      '/images/lab.jpeg',
     caption:
       'Laboratorium komputer modern berpendingin ruangan dengan perangkat PC terkini, koneksi internet berkecepatan tinggi, serta server mandiri untuk praktikum teknologi dan ujian berbasis komputer (CBT).',
     specs: ['Unit PC yang memadai', 'Jaringan Internet Cepat', 'Ruangan memiliki AC', 'Server Ujian CBT Mandiri'],
@@ -347,7 +351,7 @@ export const facilitiesData: FacilityItem[] = [
     title: 'Mushola',
     category: 'Sarana Ibadah',
     image:
-      'public/musholla.jpg',
+      '/images/musholla.jpeg',
     caption:
       'Mushola madrasah yang bersih, nyaman, dan representatif untuk pelaksanaan sholat fardhu berjamaah, sholat Dhuha, tadarus Al-Qur’an.',
     specs: ['Tempat Wudhu Bersih & Terpisah', 'Pembiasaan Sholat Berjamaah'],

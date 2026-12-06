@@ -99,7 +99,7 @@ export const TestimonialsSection: React.FC = () => {
           </div>
 
           {/* Star Rating */}
-          <div className="flex items-center gap-1 text-secondary mb-4">
+          <div className="flex items-center gap-1 text-secondary mb-1">
             {[...Array(5)].map((_, i) => (
               <span
                 key={i}
@@ -112,12 +112,12 @@ export const TestimonialsSection: React.FC = () => {
           </div>
 
           {/* Testimonial Quote */}
-          <blockquote className="font-body-lg text-base sm:text-lg text-on-surface leading-relaxed italic mb-8">
+          <blockquote className="font-body-lg text-base sm:text-lg text-on-surface leading-relaxed italic mb-8 -mt-1">
             "{currentItem.quote}"
           </blockquote>
-
+            
           {/* Navigation Controls */}
-          <div className="flex items-center justify-between pt-4 border-t border-outline-variant/40">
+          <div className="flex items-center justify-between pt-1 border-t border-outline-variant/40">
             {/* Dots */}
             <div className="flex items-center gap-2">
               {filteredTestimonials.map((_, idx) => (

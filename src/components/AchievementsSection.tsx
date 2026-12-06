@@ -1,9 +1,10 @@
+
 import React, { useState } from 'react';
 
 const achievementSlides = [
   {
     id: 'mtq-1',
-    image: 'public/mtq-1.jpg',
+    image: '/images/mtq-1.jpg',
     alt: 'Poster prestasi Luthfi Putra Setiawan, Juara 2 MTQ cabang Hifdzil Quran 5 Juz',
     title: 'Juara 2 MTQ — Hifdzil Qur’an 5 Juz',
     description:
@@ -11,11 +12,19 @@ const achievementSlides = [
   },
   {
     id: 'mtq-2',
-    image: 'public/mtq-2.jpg',
+    image: '/images/mtq-2.jpg',
     alt: 'Dokumentasi siswi membawa piala pada kegiatan MTQ di Kecamatan Tugu',
     title: 'Dokumentasi Prestasi MTQ',
     description:
       'Dokumentasi siswi MA Uswatun Hasanah Semarang dalam kegiatan Musabaqah Tilawatil Qur’an.',
+  },
+  {
+    id: 'mtq-3',
+    image: '/images/porsema-3.jpg',
+    alt: 'Dokumentasi prestasi siswa MA Uswatun Hasanah',
+    title: 'Juara 3 Porsema Tingkat Kota',
+    description:
+      'Siswa MA Uswatun Hasanah berhasil meraih Juara 3 dalam porsema tingkat Kota tahun 2025.',
   },
 ];
 
@@ -32,7 +41,9 @@ export const AchievementsSection: React.FC = () => {
   };
 
   const handleNext = () => {
-    setCurrentIndex((previous) => (previous + 1) % totalSlides);
+    setCurrentIndex((previous) =>
+      (previous + 1) % totalSlides
+    );
   };
 
   return (
@@ -41,6 +52,7 @@ export const AchievementsSection: React.FC = () => {
       className="py-space-3xl bg-background"
     >
       <div className="max-w-container-max mx-auto px-4 sm:px-gutter-desktop">
+
         {/* Judul Bagian */}
         <div className="text-center max-w-3xl mx-auto mb-10">
           <span className="bg-secondary-fixed text-on-secondary-fixed text-xs sm:text-sm px-3.5 py-1 rounded-full font-bold inline-block mb-3">
@@ -63,7 +75,7 @@ export const AchievementsSection: React.FC = () => {
           </div>
         </div>
 
-        {/* Satu Kartu dengan Dua Slide */}
+        {/* Kartu Slide Prestasi */}
         <div
           role="region"
           aria-roledescription="carousel"
@@ -76,7 +88,7 @@ export const AchievementsSection: React.FC = () => {
             aria-roledescription="slide"
             aria-label={`${currentIndex + 1} dari ${totalSlides}`}
           >
-            {/* Gambar Utuh Tanpa Label atau Tombol di Atasnya */}
+            {/* Gambar Prestasi */}
             <div className="w-full h-[420px] sm:h-[640px] bg-surface-container-low flex items-center justify-center">
               <img
                 key={currentSlide.id}
@@ -86,7 +98,7 @@ export const AchievementsSection: React.FC = () => {
               />
             </div>
 
-            {/* Keterangan Slide */}
+            {/* Keterangan Prestasi */}
             <div className="p-5 sm:p-6 text-center">
               <h3 className="text-lg sm:text-xl font-bold text-on-background">
                 {currentSlide.title}
@@ -98,8 +110,9 @@ export const AchievementsSection: React.FC = () => {
             </div>
           </div>
 
-          {/* Tombol Navigasi Slide */}
+          {/* Navigasi Slide */}
           <div className="px-4 sm:px-6 py-4 border-t border-outline-variant/40 flex items-center justify-between gap-2">
+
             <button
               type="button"
               onClick={handlePrevious}
@@ -155,6 +168,7 @@ export const AchievementsSection: React.FC = () => {
                 <path d="m9 18 6-6-6-6" />
               </svg>
             </button>
+
           </div>
         </div>
       </div>

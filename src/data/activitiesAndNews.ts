@@ -75,16 +75,16 @@ export const activitiesData: ActivityItem[] = [
     title: 'Kepanduan Pramuka (Gugus Depan)',
     category: 'Kepanduan & Karakter',
     image:
-      'https://lh3.googleusercontent.com/aida-public/AB6AXuBWdhrEBTQLll9vbTQSxLx6c33Oow6IqZ-23UNA34TH5sAyMgoGcsYj0kfYJiV7Jubo76V1xEaLlbE8aKa6uDcgmmO9yrX0ts1EHQbLAhNumKxrbvr-3QNY7t5WOaFahAbGKT1PkacwStsknXI0kQzsczFiVskmjWcrRBK8uNTX0Il_OgSikM1ECAZQPcR6HJApSmIP76b_npb_56PKiM0ATvobmJ7TbP8tr04vem9tl8iwlwi3nJ_1',
+      '/images/pramuka.jpeg',
     desc: 'Latihan kepanduan Pramuka pembentuk mental mandiri, kepemimpinan, kedisiplinan, tali-temali, pertolongan pertama, dan perkemahan bakti madrasah.',
-    schedule: 'Jumat Sore',
+    schedule: 'Jumat',
   },
   {
     id: 'futsal',
     title: 'Ekstrakurikuler Futsal',
     category: 'Olahraga & Prestasi',
     image:
-      'https://lh3.googleusercontent.com/aida-public/AB6AXuDCtOFdgwlQ29aF6S4_jQEADnDOB25uGJL2XtjS_fhh9GW9-uPXKPYh6cX8_wjD9PNyx4O4MPEGtEj5n_7rg4qS-yYQGk42tSf6jS6bbXchteNKYAPhjGdxWBO1tRUpYLxS4N8ubVMvvlL9I7Tmk2Vh2Du5Ez8nzWG-U8H5D7qybQovF2_wifIoeeN5qegQTmY2AVLrr5W-V1UZRsJSlZqG6y14ZU8uFZa3Osjg9iRKee0G244yajVj',
+      '/images/futsalan.jpeg',
     desc: 'Pembinaan bakat olahraga futsal di lapangan interlock GOR madrasah, mengasah stamina, teknik kerja sama tim, dan persiapan kejuaraan antarsekolah.',
     schedule: 'Selasa & Sabtu Sore',
   },
@@ -164,11 +164,11 @@ export const newsData: NewsItem[] = [
   },
   {
     id: 'news-4',
-    title: 'Kemitraan Pendidikan: Delegasi Universitas Al-Azhar Kairo Kunjungi MA Uswatun Hasanah',
-    slug: 'kemitraan-al-azhar-kairo-kunjungi-mauh',
+    title: '',
+    slug: '',
     category: 'Akademik',
-    date: '28 November 2024',
-    author: 'Hubungan Luar Negeri',
+    date: '',
+    author: '',
     thumbnail:
       'https://lh3.googleusercontent.com/aida-public/AB6AXuCT3p7Mx3Arq5TNWXMyAH5OQE0lVcciytoId2mYLtJhm9jLlfWpqcy0lRrZPZ8cnpUB-oslL_XkcCDSoE4b1xBl6LvBJGonOLo8nmjX_pTJ0-zhd6jalDAMI8pIzF2JXu7F7G4zNEl5QWCTONrSGplJswkRq4UKDBJ_Pjs6k5Gl-7MSgpjjNiQbtwAhy7FBi4egj9l2b2V3vdz-VZmaEp-HhMsKHibtbrnYwO1wECTJHsdfsQKOm8xX',
     summary:
@@ -183,7 +183,7 @@ export const newsData: NewsItem[] = [
     title: 'Giat Kepanduan Pramuka: Siswa-Siswi Juara Umum Lomba Ketangkasan Baris-Berbaris Se-Jawa Barat',
     slug: 'santri-juara-umum-pramuka-jabar',
     category: 'Kegiatan',
-    date: '08 November 2024',
+    date: '08 November 2026',
     author: 'Pembina Pramuka',
     thumbnail:
       'https://lh3.googleusercontent.com/aida-public/AB6AXuBWdhrEBTQLll9vbTQSxLx6c33Oow6IqZ-23UNA34TH5sAyMgoGcsYj0kfYJiV7Jubo76V1xEaLlbE8aKa6uDcgmmO9yrX0ts1EHQbLAhNumKxrbvr-3QNY7t5WOaFahAbGKT1PkacwStsknXI0kQzsczFiVskmjWcrRBK8uNTX0Il_OgSikM1ECAZQPcR6HJApSmIP76b_npb_56PKiM0ATvobmJ7TbP8tr04vem9tl8iwlwi3nJ_1',
